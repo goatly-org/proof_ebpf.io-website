@@ -8,8 +8,8 @@ categories:
   - Technology
 ---
 
-{{preview}}
+\{\{preview}}
 
 In this podcast, Wes and Frederic discuss the origin story of Polar Signals, eBPF (the enabling technology used by Polar Signals), Parca (the open-source system they built to collect continuous profiling data), and more, including things like FrostDB.
 
-{{/preview}}
+\{\{/preview}}

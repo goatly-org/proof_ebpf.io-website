@@ -7,8 +7,8 @@ categories:
   - How-To
 ---
 
-{{preview}}
+\{\{preview}}
 
 Working with eBPF? Discover how bpftool can help you load, inspect, update your eBPF programs, maps, and more.
 
-{{/preview}}
+\{\{/preview}}

@@ -7,8 +7,8 @@ categories:
   - How-To
 ---
 
-{{preview}}
+\{\{preview}}
 
 A practical guide to converting your BCC-based BPF application to libbpf + BPF CO-RE.
 
-{{/preview}}
+\{\{/preview}}

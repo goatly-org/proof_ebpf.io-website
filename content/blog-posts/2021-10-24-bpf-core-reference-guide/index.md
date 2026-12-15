@@ -7,8 +7,8 @@ categories:
   - Technology
 ---
 
-{{preview}}
+\{\{preview}}
 
 A practical reference guide to using the full power of BPF CO-RE (Compile Once – Run Everywhere).
 
-{{/preview}}
+\{\{/preview}}

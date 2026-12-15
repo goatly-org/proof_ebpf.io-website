@@ -7,3 +7,4 @@ externalUrl: '<https://www.infoq.com/news/2023/09/grafana-beyla-observability>'
 categories:
 
 - Technology
+---

@@ -8,8 +8,8 @@ categories:
   - Technology
 ---
 
-{{preview}}
+\{\{preview}}
 
 A crash in a development version of flowtrackd (the daemon that powers our Advanced TCP Protection) highlighted the fact that libxdp (and specifically the AF_XDP part) was not Linux network namespace aware. This blogpost describes the debugging journey to find the bug, as well as a fix.
 
-{{/preview}}
+\{\{/preview}}

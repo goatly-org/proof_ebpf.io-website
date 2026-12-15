@@ -8,8 +8,8 @@ categories:
   - Community
 ---
 
-{{preview}}
+\{\{preview}}
 
 eBPF is VERY powerful because it's so ingrained where all the magic happens (the Linux kernel). eBPF lets you write custom code in the kernel.
 
-{{/preview}}
+\{\{/preview}}
