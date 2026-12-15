@@ -13,7 +13,32 @@ const wrapESMPlugin = (name) =>
     };
   };
 
+const svgoConfig = {
+  plugins: [
+    {
+      name: 'preset-default',
+      params: {
+        overrides: {
+          removeViewBox: false,
+        },
+      },
+    },
+    'prefixIds',
+    'removeDimensions',
+  ],
+};
+
 module.exports = {
+  vite: {
+    resolve: { tsconfigPaths: true },
+    plugins: [
+      // eslint-disable-next-line global-require
+      require('vite-plugin-svgr').default({
+        include: '**/*.inline.svg',
+        svgrOptions: { plugins: ['@svgr/plugin-svgo', '@svgr/plugin-jsx'], svgoConfig },
+      }),
+    ],
+  },
   flags: { DEV_SSR: process.env.GATSBY_DEV_SSR || false },
   siteMetadata: {
     siteTitle: 'eBPF - Introduction, Tutorials & Community Resources',
@@ -96,11 +121,12 @@ module.exports = {
       resolve: 'gatsby-plugin-mdx',
       options: {
         extensions: ['.mdx', '.md'],
+        mdFormat: 'mdx',
         mdxOptions: {
           remarkPlugins: [
             // Add GitHub Flavored Markdown (GFM) support
             // eslint-disable-next-line global-require
-            require('remark-gfm'),
+            require('remark-gfm').default,
           ],
           rehypePlugins: [wrapESMPlugin('rehype-slug')],
         },
@@ -144,20 +170,7 @@ module.exports = {
         inlineSvgOptions: [
           {
             test: /\.inline.svg$/,
-            svgoConfig: {
-              plugins: [
-                {
-                  name: 'preset-default',
-                  params: {
-                    overrides: {
-                      removeViewBox: false,
-                    },
-                  },
-                },
-                'prefixIds',
-                'removeDimensions',
-              ],
-            },
+            svgoConfig,
           },
         ],
       },
