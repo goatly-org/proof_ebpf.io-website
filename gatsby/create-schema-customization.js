@@ -10,9 +10,6 @@ module.exports = ({ actions }) => {
       isPublished: Boolean
       publishedUrl: String
     }
-    type MdxFields {
-      author: String
-    }
   `;
   createTypes(typeDefs);
 };

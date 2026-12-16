@@ -7,4 +7,3 @@ externalUrl: '<https://cloudnativenow.com/topics/not-your-grandpas-packet-filter
 categories:
 
 - Technology
----

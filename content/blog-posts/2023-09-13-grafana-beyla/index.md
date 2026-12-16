@@ -8,4 +8,3 @@ categories:
 
 - Technology
 - How-To
----
