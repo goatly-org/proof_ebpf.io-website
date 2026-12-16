@@ -31,6 +31,9 @@ const svgoConfig = {
 module.exports = {
   vite: {
     resolve: { tsconfigPaths: true },
+    // goatly: gatsby-plugin-svgr-svgo replaces the webpack config, and the define of
+    // gatsby-plugin-manifest is lost with it: its gatsby-browser.js then stops on the name
+    define: { __MANIFEST_PLUGIN_HAS_LOCALISATION__: 'false' },
     plugins: [
       // eslint-disable-next-line global-require
       require('vite-plugin-svgr').default({
